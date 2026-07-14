@@ -22,8 +22,4 @@ The Resources category contains many natural and man-made resources which are us
 ### [Radioactive](https://github.com/Massira53531/Slimefun-Local/wiki/Radiation) materials
 * [Blistering Ingot](https://github.com/Massira53531/Slimefun-Local/wiki/Blistering-Ingot)
 * [Uranium](https://github.com/Massira53531/Slimefun-Local/wiki/Uranium)
-* [Neptunium](https://github.com/Massira53531/Slimefun-Local/wiki/Neptunium)
-* [Plutonium](https://github.com/Massira53531/Slimefun-Local/wiki/Plutonium)
-* [Boosted Uranium](https://github.com/Massira53531/Slimefun-Local/wiki/Boosted-Uranium)
-* [Nether Ice](https://github.com/Massira53531/Slimefun-Local/wiki/Nether-Ice)
-* [Enriched Nether Ice](https://github.com/Massira53531/Slimefun-Local/wiki/Enriched-Nether-Ice)
+
