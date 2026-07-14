@@ -2,7 +2,7 @@
 * [What is Slimefun?](https://github.com/Massira53531/Slimefun-Local/wiki/Slimefun-in-a-nutshell)
 * [Getting Started](https://github.com/Massira53531/Slimefun-Local/wiki/Getting-Started)
 * [Common Issues and Problems](https://github.com/Massira53531/Slimefun-Local/wiki/Common-Issues)
-* [FAQ](https://github.com/Massira53531/Slimefun-Local/wiki/FAQ)
+* [FAQ and Frequently Asked Questions](https://github.com/Massira53531/Slimefun-Local/wiki/FAQ and Frequently Asked Questions)
 
 ## Categories
 * [Weapons](https://github.com/Massira53531/Slimefun-Local/wiki/Weapons)
