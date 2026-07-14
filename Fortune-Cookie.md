@@ -1,1 +1,1 @@
-A Fortune Cookie is a [Food](https://github.com/Slimefun/Slimefun4/wiki/Food) item added by Slimefun. When consumed, it displays a message about your future.
+A Fortune Cookie is a [Food](https://github.com/Massira53531/Slimefun-Local/wiki/Food) item added by Slimefun. When consumed, it displays a message about your future.
