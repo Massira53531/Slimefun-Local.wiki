@@ -65,7 +65,7 @@ You can only enchant an Item from Slimefun by using an [Auto-Enchanter](https://
 ## Is it Slimefun or SlimeFun
 It's Slimefun, one day everyone will know the correct spelling... one day... maybe... who knows honestly.
 
-## How do energy connectors work?
+## How do energy connectors / cargo connectors work?
 
 Energy regulator range is 7 blocks, **in a straight line** in all directions (north south east west up and down). This means the energy network would look like the attached image, where:
 🌟 is the regulator
