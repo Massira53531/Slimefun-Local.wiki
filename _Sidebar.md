@@ -1,3 +1,5 @@
+## [Home](https://github.com/Massira53531/Slimefun-Local/wiki/)
+
 ## Overview
 * [What is Slimefun?](https://github.com/Massira53531/Slimefun-Local/wiki/Slimefun-in-a-nutshell)
 * [Getting Started](https://github.com/Massira53531/Slimefun-Local/wiki/Getting-Started)
