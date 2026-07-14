@@ -26,7 +26,6 @@ For more information on the individual items in this category, see the table of 
 * [Reactors](https://github.com/Massira53531/Slimefun-Local/wiki/Reactors)
 
 ### Machines
-* [Animal Growth Accelerator](https://github.com/Massira53531/Slimefun-Local/wiki/Animal-Growth-Accelerator)
 * [Auto Anvil](https://github.com/Massira53531/Slimefun-Local/wiki/Auto-Anvil)
 * [Auto Disenchanter](https://github.com/Massira53531/Slimefun-Local/wiki/Auto-Disenchanter)
 * [Auto Drier](https://github.com/Massira53531/Slimefun-Local/wiki/Auto-Drier)
@@ -51,8 +50,7 @@ For more information on the individual items in this category, see the table of 
 * [Food Fabricator](https://github.com/Massira53531/Slimefun-Local/wiki/Food-Fabricator)
 * [Freezer](https://github.com/Massira53531/Slimefun-Local/wiki/Freezer)
 * [Heated Pressure Chamber](https://github.com/Massira53531/Slimefun-Local/wiki/Heated-Pressure-Chamber)
-* [Iron Golem Assembler](https://github.com/Massira53531/Slimefun-Local/wiki/Iron-Golem-Assembler)
 * [Produce Collector](https://github.com/Massira53531/Slimefun-Local/wiki/Produce-Collector)
 * [Refinery](https://github.com/Massira53531/Slimefun-Local/wiki/Refinery)
 * [Tree Growth Accelerator](https://github.com/Massira53531/Slimefun-Local/wiki/Tree-Growth-Accelerator)
-* [Wither Assembler](https://github.com/Massira53531/Slimefun-Local/wiki/Wither-Assembler)
+
