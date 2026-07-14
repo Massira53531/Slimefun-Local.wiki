@@ -1,4 +1,4 @@
-Welcome to A Slimefun4's Updated Wiki and guide for whoever clones it
+Welcome to a Slimefun Modified wiki for Geofront
 
 # Overview
 * [What is Slimefun?](https://github.com/Slimefun/Slimefun4/wiki/Slimefun-in-a-nutshell)
