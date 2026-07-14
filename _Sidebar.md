@@ -1,4 +1,4 @@
-## [Home](https://github.com/Massira53531/Slimefun-Local/wiki/)
+## [Home](https://github.com/Massira53531/Slimefun-Local/wiki)
 
 ## Overview
 * [What is Slimefun?](https://github.com/Massira53531/Slimefun-Local/wiki/Slimefun-in-a-nutshell)
