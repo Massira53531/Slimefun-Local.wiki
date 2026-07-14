@@ -1,12 +1,5 @@
 Welcome to a Slimefun Modified wiki for Geofront
 
-# Overview (Currently Broken)
-* [What is Slimefun?](https://github.com/Slimefun/Slimefun4/wiki/Slimefun-in-a-nutshell)
-* [Getting Started](https://github.com/Slimefun/Slimefun4/wiki/Getting-Started)
-* [Permissions](https://github.com/Slimefun/Slimefun4/wiki/Permissions) & [Commands](https://github.com/Slimefun/Slimefun4/wiki/Commands)
-* [Frequently Asked Questions (FAQ)](https://github.com/Slimefun/Slimefun4/wiki/FAQ)
-* [Common Issues](https://github.com/Slimefun/Slimefun4/wiki/Common-Issues)
-
 ## Banned Items relative to normal SF (Items may or may not also appear here is not its intuitive)
 
 ## **Slimefun Ban List**
@@ -53,11 +46,8 @@ TBD depending on the scale of automation as well as consultation with head dev
 * [Basic Machines](https://github.com/Massira53531/Slimefun-Local/wiki/Basic-Machines)
 * [Resources](https://github.com/Massira53531/Slimefun-Local/wiki/Resources)
 * [Tools](https://github.com/Massira53531/Slimefun-Local/wiki/Tools)
-* [Armor](https://github.com/Massira53531/Slimefun-Local/wiki/Armor)
-* [Magical Armor](https://github.com/Massira53531/Slimefun-Local/wiki/Magical-Armor)
 * [Magical Items](https://github.com/Massira53531/Slimefun-Local/wiki/Magical-Items)
 * [Magical Gadgets](https://github.com/Massira53531/Slimefun-Local/wiki/Magical-Gadgets)
-* [Talismans](https://github.com/Massira53531/Slimefun-Local/wiki/Talismans)
 * [Technical Components](https://github.com/Massira53531/Slimefun-Local/wiki/Technical-Components)
 * [Miscellaneous](https://github.com/Massira53531/Slimefun-Local/wiki/Miscellaneous-Items)
 * [Energy & Electricity](https://github.com/Massira53531/Slimefun-Local/wiki/Electric-Machines)
@@ -65,7 +55,6 @@ TBD depending on the scale of automation as well as consultation with head dev
 * [Technical Gadgets](https://github.com/Massira53531/Slimefun-Local/wiki/Technical-Gadgets)
 * [Programmable Androids](https://github.com/Massira53531/Slimefun-Local/wiki/Androids)
 * [Cargo Management](https://github.com/Massira53531/Slimefun-Local/wiki/Cargo-Management)
-* [Seasonal Categories](https://github.com/Massira53531/Slimefun-Local/wiki/Seasonal-Categories)
 
 ## Useful Discord's 
 Slimefun's Official Server with a Questions Chanel
