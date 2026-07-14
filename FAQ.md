@@ -71,7 +71,10 @@ Energy regulator range is 7 blocks, **in a straight line** in all directions (no
 🌟 is the regulator
 ✅ is a place where energy components are in range
 🟥 is a place where energy components are out of range
+
 <img width="443" height="385" alt="image" src="https://github.com/user-attachments/assets/a5e59739-1c22-43f3-b32f-f323fc67d95f" />
+
+
 If you place an energy connector in any ✅ place, it behaves the same way as a new regulator, extending by another 7 in all directions.
 
 Cargo works just the same, but the range is 6 instead of 7
