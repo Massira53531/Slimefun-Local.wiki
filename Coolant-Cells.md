@@ -13,3 +13,12 @@ Reactor Coolant Cells are used to cool the [Nuclear Reactor](https://github.com/
 
 ### Nether Ice Coolant Cell
 Nether Ice Coolant Cells are used to cool the [Nether Star Reactor](https://github.com/Massira53531/Slimefun-Local/wiki/Reactors) and are required for its operation. 
+
+## How long does coolant last in reactors?
+Coolant lasts for 25 seconds no matter the type (normal or Nether Ice). Here is a table with the required amount of coolant per piece of fuel:
+| Fuel            | Duration    | Coolant type | Coolant amount |
+| --------------- | ----------- | ------------ | -------------- |
+| Uranium         | 20m (1200s) | Normal       | 48             |
+| Neptunium       | 10m (600s)  | Normal       | 24             |
+| Boosted Uranium | 25m (1500s) | Normal       | 60             |
+| Nether Star     | 30m (1800s) | Nether Ice   | 72             |
