@@ -19,6 +19,4 @@ Most of these items do not have special properties on their own, so not all of t
 * [Wither-Proof Obsidian](https://github.com/Massira53531/Slimefun-Local/wiki/Wither-Proof-Blocks)
 * Plastic Sheet
 * [Android Memory Core](https://github.com/Massira53531/Slimefun-Local/wiki/Androids)
-* [Wither-Proof Glass](https://github.com/Massira53531/Slimefun-Local/wiki/Wither-Proof-Blocks)
 * [Reactor Coolant Cell](https://github.com/Massira53531/Slimefun-Local/wiki/Coolant-Cells)
-* [Nether Ice Coolant Cell](https://github.com/Massira53531/Slimefun-Local/wiki/Coolant-Cells)
