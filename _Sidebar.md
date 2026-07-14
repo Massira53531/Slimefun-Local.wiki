@@ -5,6 +5,7 @@
 * [Getting Started](https://github.com/Massira53531/Slimefun-Local/wiki/Getting-Started)
 * [Common Issues and Problems](https://github.com/Massira53531/Slimefun-Local/wiki/Common-Issues)
 * [Frequently Asked Questions](https://github.com/Massira53531/Slimefun-Local/wiki/FAQ-and-Frequently-Asked-Questions)
+* [Banned Items relative to normal](https://github.com/Massira53531/Slimefun-Local/wiki/Banned-Items)
 
 ## Categories
 * [Weapons](https://github.com/Massira53531/Slimefun-Local/wiki/Weapons)
